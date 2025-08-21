@@ -1,0 +1,185 @@
+.contact-information-bar {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(137, 241, 67, 0.3);
+
+}
+
+.contact-information-bar p {
+    margin: 20px auto;
+    padding: 0.5rem;
+}
+
+.navbar-brand {
+    margin: auto;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 1.5rem;
+}
+
+.dropdown {
+    margin-right: 5%;
+}
+
+#navbar-icon {
+
+    height: 100%;
+    width: 60%;
+}
+
+#logo {
+    height: 100%;
+    width: 60%;
+    display: flex;
+    margin: 0 auto 0;
+}
+
+div .col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div#index-brand1-p1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quick-links .container .row .col-md-4 .card-body:hover {
+    background-color: rgba(163, 226, 91, 0.3);
+    box-shadow: 10px 10px 10px 0px rgba(0, 0, 0, 0.2);
+
+}
+
+div#index-brand1-p2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+
+p#m-txt-1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: clamp(1.8rem, 2.5vw, 2.5vw);
+    text-align: center;
+    color: #0e243a;
+
+}
+
+p#m-txt-2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: clamp(0.1rem, 1.5vw, 1.5rem);
+    text-align: center;
+    color: #0e243a;
+
+}
+
+p#m-txt-3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: clamp(0.8rem, 2vw, 1.5rem);
+    text-align: center;
+    color: #0e243a;
+}
+
+p#m-txt-4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: clamp(0.8rem, 2.5vw, 4rem);
+    text-align: center;
+    color: #0e243a;
+}
+
+p#about-txt-1 {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+    color: #0e243a;
+
+}
+
+p#m-txt-6 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 2vw, 3rem);
+    text-align: center;
+    color: #0e243a;
+    padding-top: 20%;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 2rem 0;
+    font-size: clamp(0.1rem, 2.5rem, 3rem);
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #b3bbc4;
+}
+
+.divider:not(:empty)::before {
+    margin-right: 1rem;
+}
+
+.divider:not(:empty)::after {
+    margin-left: 1rem;
+}
+
+.divider span {
+    font-weight: 700;
+    color: #739457;
+}
+
+#contact-form {
+    background-color: rgba(163, 226, 91, 0.3);
+    padding: 15px;
+    border-radius: 2%;
+
+}
+
+.contact-img {
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.row .fa-solid {
+    color: #cf9822;
+    font-size: 30px;
+}
+
+.row p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+
+}
+
+.row .col-md-3 {
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+footer {
+    font-size: 1.2rem;
+    background-color: rgba(145, 161, 173, 0.5);
+    margin-top: 6vw;
+    padding: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .contact-information-bar {
+        display: none;
+    }
+
+}

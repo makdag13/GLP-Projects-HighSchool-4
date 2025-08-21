@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lakeside Collegiate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="contact-information-bar">
+        <p><i class="fa-solid fa-phone"></i> Tel: + 48 573880659</p>
+        <p> <i class="fa-solid fa-envelope"> </i>Email: admistracja@Lakeside.edu.pl</p>
+        <p><i class="fa-brands fa-facebook-f"></i>Facebook: facebook.com/lakesidecafevibes</p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"> <img src="Img/index/logo.png" alt="icon" width="60"
+                    height="auto">Lakeside Collegiate</a>
+            <div class="dropdown">
+                <button class="btn  dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Menu
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="index.html">Home</a></li>
+                    <li><a class="dropdown-item" href="about.html">About us</a></li>
+                    <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+                    <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero gallery-hero text-white text-center py-5 bg-secondary">
+        <div class="container">
+            <h1 class="display-5"><b>Gallery</b></h1>
+            <p class="lead">Moments from our campus life</p>
+        </div>
+    </header>
+
+
+    <section class="gallery-section py-5">
+        <div class="divider"><span>Graduation Day Memories</span></div>
+        <div class="container">
+            <div class="row g-3">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-1.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-2.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-3.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-4.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="divider"><span>Summer School Memories</span></div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-5.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-6.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-7.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <img src="Img/galeri/galeri-img-8.jpg" class="img-fluid rounded gallery-img" alt="Event Photo"
+                        data-bs-toggle="modal" data-bs-target="#imageModal">
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body text-center">
+                    <img src="" id="modalImage" class="img-fluid rounded" alt="Large View">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="text-center py-3">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Designed and developed by GLP Software.. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/galeri.js"></script>
+
+</body>
+
+</html>

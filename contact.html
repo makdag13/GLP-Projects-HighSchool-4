@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lakeside Collegiate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="contact-information-bar">
+        <p><i class="fa-solid fa-phone"></i> Tel: + 48 573880659</p>
+        <p> <i class="fa-solid fa-envelope"> </i>Email: admistracja@Lakeside.edu.pl</p>
+        <p><i class="fa-brands fa-facebook-f"></i>Facebook: facebook.com/lakesidecafevibes</p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"> <img src="Img/index/logo.png" alt="icon" width="60"
+                    height="auto">Lakeside Collegiate</a>
+            <div class="dropdown">
+                <button class="btn  dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Menu
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="index.html">Home</a></li>
+                    <li><a class="dropdown-item" href="about.html">About us</a></li>
+                    <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+                    <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="py-5">
+        <div class="container-xxl">
+            <h2 class="text-left mb-4">Get in Touch</h2>
+            <div class="row justify-content-center ">
+                <div class="col-md-6" id="contact-form">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" name="name" class="form-control" id="name"
+                                placeholder="Enter your full name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" name="email" class="form-control" id="email"
+                                placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" name="subject" class="form-control" id="subject"
+                                placeholder="Message subject">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea name="message" class="form-control" id="message" rows="5"
+                                placeholder="Write your message here..."></textarea>
+                        </div>
+                        <div id="liveAlertPlaceholder"></div>
+                        <button type="submit" id="liveAlertBtn" class="btn btn-primary w-100 bs-dark">Send
+                            Message</button>
+                    </form>
+                </div>
+
+                <div class="col-6" style="min-width: 400px;">
+                    <img class="contact-img" src="Img/contact/contact-img-1.png" alt="student"
+                        style="height: 100%; width: 100%; object-fit: cover; overflow: hidden; min-height: 250px; ">
+                </div>
+            </div>
+
+            <div class="row mt-5 text-center">
+                <div class="col-md-3 offset-1" <h5><i class="fa-solid fa-location-dot"></i> School Address</h5>
+                    <p>123 Liberty St, Warsaw, Poland</p>
+                </div>
+                <div class="col-md-3 offset-1" <h5><i class="fa-solid fa-envelope"></i>Email</h5>
+                    <p><a href="mailto:info@libertyhigh.pl">info@libertyhigh.pl</a></p>
+                </div>
+                <div class="col-md-3 offset-1" <h5> <i class="fa-solid fa-phone"></i> Phone</h5>
+                    <p>+48 123 456 789</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Designed and developed by GLP Software. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://kit.fontawesome.com/8d2e41c33b.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
